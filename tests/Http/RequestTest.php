@@ -41,7 +41,7 @@ final class RequestTest extends TestCase
 
     public function testCanAccessTheRequestUriPath(): void
     {
-        $request = $this->makeRequest('https://::request-uri::/::path::');
+        $request = $this->makeRequest('https://example.com/::path::');
 
         self::assertSame('/::path::', $request->getPath());
     }
